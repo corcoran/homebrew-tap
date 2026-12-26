@@ -1,27 +1,27 @@
 class Stui < Formula
   desc "Syncthing TUI for file and folder management"
   homepage "https://github.com/corcoran/stui"
-  version "0.16.2"
+  version "0.16.3"
 
   on_macos do
     on_arm do
       url "https://github.com/corcoran/stui/releases/download/v#{version}/stui-macos-arm64.tar.gz"
-      sha256 "4409eddc60bfbd8f6a79b93ff9b48182e3b4fff4cb9f8a6857ca884f130e3ed5"
+      sha256 "96b701e4205b2c393e3189f902a8bd14ac916d1868a8ec1b5055a67973b2e3c6"
     end
     on_intel do
       url "https://github.com/corcoran/stui/releases/download/v#{version}/stui-macos-intel.tar.gz"
-      sha256 "d3dfdf6fe8ca6ecc4c756223add4c27db50f6732a57cb1bfd74f99d13252cfeb"
+      sha256 "3c2dcb8e82cfc88692a2f0d9f6822a312f39405c372901bc4f53edc437dd0e0a"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/corcoran/stui/releases/download/v#{version}/stui-linux-aarch64.tar.gz"
-      sha256 "e20c161c2f44c9dfd343fefdab4ebaa1e50f6df3b9aa736ceda4b49e55278564"
+      sha256 "6e265c0fbde0a7c440eaa6c454b926a4f5130254a4a870d4f0fea9c6bc08ab2e"
     end
     on_intel do
       url "https://github.com/corcoran/stui/releases/download/v#{version}/stui-linux-x86_64.tar.gz"
-      sha256 "dba198cae9dfdfa484b601bab3a4ee9e8d4686e037f0c398235b9ecaed136f33"
+      sha256 "d06f447e363833bb0d95b6f46f9bb68e5e0772d7a1803e10dd91d3df64b3b55e"
     end
   end
 
