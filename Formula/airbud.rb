@@ -1,27 +1,27 @@
 class Airbud < Formula
   desc "Airflow TUI to view, trigger and clear DAGs and manage variables and connections"
   homepage "https://github.com/corcoran/airbud"
-  version "0.2.1"
+  version "0.2.2"
 
   on_macos do
     on_arm do
       url "https://github.com/corcoran/airbud/releases/download/v#{version}/airbud-macos-arm64.tar.gz"
-      sha256 "0708cde255b2b85d5153b71e2582d045ea6a0f2ab2c952461e7f7345e7e6c1ab"
+      sha256 "2a487379a77d7929b974a965bfacde5650c0608408e2303e3675f5e588949bb8"
     end
     on_intel do
       url "https://github.com/corcoran/airbud/releases/download/v#{version}/airbud-macos-intel.tar.gz"
-      sha256 "8048e7efc03b767ecb8889e344148c80c413cee43a7c8aebe909d168a94a553a"
+      sha256 "6cb95fc7b43bd68cc0bbcad905d30de034aa0da95c57b117c8097fd74d1a59ea"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/corcoran/airbud/releases/download/v#{version}/airbud-linux-aarch64.tar.gz"
-      sha256 "e16a077591d2025c9aaa3c4865f895d94e0bae75cd8e2443540f5cd4f88d5eac"
+      sha256 "46e137bd50bc18b141e164a389298348eecf4f3980b11b5d47bc26fa724001bf"
     end
     on_intel do
       url "https://github.com/corcoran/airbud/releases/download/v#{version}/airbud-linux-x86_64.tar.gz"
-      sha256 "dbb4cf66a9b000ed684c1c20a7be86e20250698d72d21a2720b47953c1758ffe"
+      sha256 "92e45c65e9408f145ccdf05c145fc1597dd987bb98576948033130ced79809d8"
     end
   end
 
